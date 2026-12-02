@@ -1,0 +1,2 @@
+# Kinetix
+the discord alternative
